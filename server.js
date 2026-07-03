@@ -47,8 +47,7 @@ const server = http.createServer((req, res) => {
           return;
         }
 
-        const modelo = conBusqueda ? 'groq/compound' : 'llama-3.3-70b-versatile';
-
+const modelo = 'llama-3.3-70b-versatile';
         const respuestaGroq = await fetch('https://api.groq.com/openai/v1/chat/completions', {
           method: 'POST',
           headers: {
